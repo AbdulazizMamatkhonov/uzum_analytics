@@ -1,0 +1,118 @@
+{
+  "query": {
+    "operationName": "getMakeSearch",
+    "variables": {
+      "queryInput": {
+        "categoryId": 13211,
+        "showAdultContent": "TRUE",
+        "filters": [],
+        "sort": "BY_RELEVANCE_DESC",
+        "pagination": {
+          "offset": 200,
+          "limit": 100
+        },
+        "correctQuery": false,
+        "getFastCategories": true,
+        "fastCategoriesLimit": 11,
+        "fastCategoriesLevelOffset": 2,
+        "getPromotionItems": true,
+        "getFastFacets": false,
+        "fastFacetsLimit": 0
+      }
+    },
+    "query": "query getMakeSearch($queryInput: MakeSearchQueryInput!) {\n          makeSearch(query: $queryInput) {\n            items {\n              catalogCard {\n                productId\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n        }"
+  },
+  "response": {
+    "data": {
+      "makeSearch": {
+        "items": [
+          {
+            "catalogCard": {
+              "productId": 1246009,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1262806,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1245990,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1262817,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          }
+        ],
+        "__typename": "MakeSearchResult"
+      }
+    }
+  },
+  "timestamp": "2025-05-16T16:30:54.992Z",
+  "offset": 200,
+  "limit": 100,
+  "searchType": "category",
+  "searchValue": "13211",
+  "retryCount": 0,
+  "jitter": 336,
+  "requestMetrics": {
+    "totalRequests": 912,
+    "requestsSinceLastRateLimit": 121,
+    "timeSinceLastRateLimit": 1894027,
+    "rateLimitHistory": [
+      {
+        "timestamp": "2025-05-16T15:54:08.227Z",
+        "requestsSinceLastLimit": 49,
+        "timeSinceLastLimit": 1747410848142,
+        "retryCount": 0
+      },
+      {
+        "timestamp": "2025-05-16T15:55:05.438Z",
+        "requestsSinceLastLimit": 137,
+        "timeSinceLastLimit": 57128,
+        "retryCount": 0
+      },
+      {
+        "timestamp": "2025-05-16T15:57:03.162Z",
+        "requestsSinceLastLimit": 295,
+        "timeSinceLastLimit": 117644,
+        "retryCount": 0
+      },
+      {
+        "timestamp": "2025-05-16T15:57:37.025Z",
+        "requestsSinceLastLimit": 77,
+        "timeSinceLastLimit": 33775,
+        "retryCount": 0
+      },
+      {
+        "timestamp": "2025-05-16T15:58:05.544Z",
+        "requestsSinceLastLimit": 63,
+        "timeSinceLastLimit": 28437,
+        "retryCount": 0
+      },
+      {
+        "timestamp": "2025-05-16T15:58:38.596Z",
+        "requestsSinceLastLimit": 75,
+        "timeSinceLastLimit": 32968,
+        "retryCount": 0
+      },
+      {
+        "timestamp": "2025-05-16T15:59:19.330Z",
+        "requestsSinceLastLimit": 95,
+        "timeSinceLastLimit": 40649,
+        "retryCount": 0
+      }
+    ]
+  }
+}
