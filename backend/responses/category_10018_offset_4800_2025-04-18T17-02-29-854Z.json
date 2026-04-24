@@ -1,0 +1,747 @@
+{
+  "query": {
+    "operationName": "getMakeSearch",
+    "variables": {
+      "queryInput": {
+        "categoryId": 10018,
+        "showAdultContent": "TRUE",
+        "filters": [],
+        "sort": "BY_RELEVANCE_DESC",
+        "pagination": {
+          "offset": 4800,
+          "limit": 100
+        },
+        "correctQuery": false,
+        "getFastCategories": true,
+        "fastCategoriesLimit": 11,
+        "fastCategoriesLevelOffset": 2,
+        "getPromotionItems": true,
+        "getFastFacets": false,
+        "fastFacetsLimit": 0
+      }
+    },
+    "query": "query getMakeSearch($queryInput: MakeSearchQueryInput!) {\n          makeSearch(query: $queryInput) {\n            items {\n              catalogCard {\n                productId\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n        }"
+  },
+  "response": {
+    "data": {
+      "makeSearch": {
+        "items": [
+          {
+            "catalogCard": {
+              "productId": 1550258,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1553773,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1227366,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1549166,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1610280,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1451802,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1549440,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1396575,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1609879,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 885107,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 890527,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1322518,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 346938,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1576567,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1137528,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1000513,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 339953,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1490417,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1522595,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 785486,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1576567,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1549502,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1118102,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1083573,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 885120,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1456765,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1480550,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1493979,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1358223,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1514869,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1558569,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1309702,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 254122,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1614798,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 827481,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1296988,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1614798,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 956143,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1382257,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 448580,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1443009,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 790674,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1614798,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1576379,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 968918,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1254519,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1598863,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1511123,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 235413,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 867112,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1211610,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 223684,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 872340,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1035263,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 302286,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1595857,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1588501,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 223685,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1349235,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1172324,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1596770,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1536217,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 397237,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1447621,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1199460,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1465802,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1572306,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1552071,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1521310,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1397724,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 364947,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1119093,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 890838,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 475610,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 752747,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1387763,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1238209,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1112908,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1172324,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1471557,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1617328,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1431597,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1460378,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1493736,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1400580,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1281572,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1502992,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1638378,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1554652,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1363289,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1541441,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1281398,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 979404,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1602368,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1484423,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1619927,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 969423,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1501823,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1184277,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          },
+          {
+            "catalogCard": {
+              "productId": 1180373,
+              "__typename": "SkuGroupCard"
+            },
+            "__typename": "Item"
+          }
+        ],
+        "__typename": "MakeSearchResult"
+      }
+    }
+  },
+  "timestamp": "2025-04-18T17:02:29.854Z",
+  "offset": 4800,
+  "limit": 100,
+  "searchType": "category",
+  "searchValue": "10018",
+  "retryCount": 0,
+  "jitter": 339,
+  "requestMetrics": {
+    "totalRequests": 51,
+    "requestsSinceLastRateLimit": 51,
+    "timeSinceLastRateLimit": 1744995748334,
+    "rateLimitHistory": []
+  }
+}

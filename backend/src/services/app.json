@@ -1,0 +1,960 @@
+{
+  "id": 1541663,
+  "title": "Smartfon Honor X9C Smart 8/256 GB 108 MP kamera 5800 mAH akkumulyator+ bonus Honor Gift",
+  "description": "<p><br /></p><p><img src=\"https://images.uzum.uz/cu4et16i4n324lr4fq30/original.jpg\" /><img src=\"https://images.uzum.uz/cu4esuc5j42bjc48khjg/original.jpg\" /><img src=\"https://images.uzum.uz/cu4essmi4n324lr4fq20/original.jpg\" /><img src=\"https://images.uzum.uz/cu4esqdht56ksubdp0m0/original.jpg\" /><img src=\"https://images.uzum.uz/cu4esp45j42bjc48khi0/original.jpg\" /><img src=\"https://images.uzum.uz/cu4esmui4n324lr4fpv0/original.jpg\" /><img src=\"https://images.uzum.uz/cu4esldht56ksubdp0k0/original.jpg\" /><img src=\"https://images.uzum.uz/cu4esjk5j42bjc48khf0/original.jpg\" /></p>",
+  "shortDescription": "Honor X9c Smart 8/256GB smartfoni ilg‘or texnologiyalar, kuchli texnik xususiyatlar va nafis dizayn kombinatsiyasi bo‘lib, barcha kundalik foydalanish va ko‘ngilochar ehtiyojlaringizni qondira oladi. Ushbu qurilma yordamida siz nafaqat zamonaviy gadjetni, balki har qanday vazifani bajara oladigan ishonchli yordamchini ham olasiz.",
+  "rating": 4.9,
+  "ordersQuantity": 50,
+  "feedbackQuantity": 15,
+  "minFullPrice": 3249000,
+  "minSellPrice": 3239000,
+  "favorite": false,
+  "attributes": [
+    "Ekran turi TFT LCD",
+    "Android OS versiyasi 14",
+    "Ekran diagonali (dyuym) 6.8",
+    "Ekran o'lchamlari (piksel) 1080 x 2412",
+    "Protsessor modeli Mediatek Dimensity 7025 Ultra",
+    "Yadrolar soni 8",
+    "asosiy kamera (MP) 108",
+    "Asosiy kamera (MP) 108",
+    "Selfi kamerasi (MP) 16",
+    "Batareya quvvati (mAh) 5800"
+  ],
+  "category": {
+    "id": 15271,
+    "title": "Smartfonlar Android",
+    "parentList": [
+      { "id": 1, "title": "Barcha toifalar" },
+      { "id": 10020, "title": "Elektronika" },
+      { "id": 10044, "title": "Smartfonlar va telefonlar" },
+      { "id": 12690, "title": "Smartfonlar" }
+    ]
+  },
+  "characteristics": [
+    {
+      "id": -1,
+      "title": "Rang",
+      "type": "IMAGE",
+      "values": [
+        { "id": -5, "title": "Oq", "value": "#ffffff" },
+        { "id": -124, "title": "Feruza ", "value": "#71c5a1" },
+        { "id": -1, "title": "Qora", "value": "#000000" }
+      ]
+    },
+    {
+      "id": 6265721,
+      "title": "Honor",
+      "type": "TEXT",
+      "values": [
+        {
+          "id": 6265722,
+          "title": "Honor X9C Smart 8/256 GB",
+          "value": "Honor X9C Smart 8/256 GB"
+        }
+      ]
+    }
+  ],
+  "skuList": [
+    {
+      "id": 5065671,
+      "availableAmount": 1,
+      "skuTitle": "СОТОВЫЕ-9СSMART-8GA256S-БИРЮЗ",
+      "sellPrice": 3239000,
+      "fullPrice": 3249000,
+      "discount": {
+        "discountPrice": null,
+        "discountAmount": null,
+        "priceText": null
+      },
+      "properties": [
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 961,
+            "measurementUnit": null,
+            "title": "Ishlab chiqarish mamlakati",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 66032,
+          "name": "Xitoy"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 1187,
+            "measurementUnit": null,
+            "title": "Brend",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 113201,
+          "name": "Honor"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 1188,
+            "measurementUnit": null,
+            "title": "Model",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 611791,
+          "name": "Honor X9c Smart 5G"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 924,
+            "measurementUnit": null,
+            "title": "Rang",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 510801,
+          "name": "Feruza"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 2773,
+            "measurementUnit": null,
+            "title": "Operativ xotira, Gb",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 199040,
+          "name": "8"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 4342,
+            "measurementUnit": null,
+            "title": "Operatsion tizim",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 593082,
+          "name": "Android"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 957,
+            "measurementUnit": null,
+            "title": "Autentifikatsiya",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 65517,
+          "name": "Yuzni aniqlash"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 957,
+            "measurementUnit": null,
+            "title": "Autentifikatsiya",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 65518,
+          "name": "Barmoq izi skaneri"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3455,
+            "measurementUnit": null,
+            "title": "SIM-karta uyalari soni",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 525027,
+          "name": "2"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3457,
+            "measurementUnit": null,
+            "title": "Old kamera aniqligi",
+            "type": "RANGED_VALUE"
+          },
+          "id": 525031,
+          "name": "16"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 2772,
+            "measurementUnit": null,
+            "title": "O'rnatilgan xotira, Gb",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 199029,
+          "name": "256"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3575,
+            "measurementUnit": null,
+            "title": "NFC",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 542676,
+          "name": "Mavjud"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3276,
+            "measurementUnit": null,
+            "title": "Ekran turi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 613963,
+          "name": "TFT"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3456,
+            "measurementUnit": null,
+            "title": "Asosiy kamera aniqligi",
+            "type": "RANGED_VALUE"
+          },
+          "id": 525030,
+          "name": "108"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3274,
+            "measurementUnit": null,
+            "title": "Ekranni yangilash tezligi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 506301,
+          "name": "120 GHz"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3453,
+            "measurementUnit": null,
+            "title": "Ekran diagonali",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 523928,
+          "name": "6.5\" dan"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 946,
+            "measurementUnit": null,
+            "title": "Slotlar vazifasi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 64627,
+          "name": "SIM 2"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 946,
+            "measurementUnit": null,
+            "title": "Slotlar vazifasi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 64626,
+          "name": "SIM 1"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3466,
+            "measurementUnit": null,
+            "title": "Xotira kartasini qo'llab-quvvatlash",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 580964,
+          "name": "Mavjud emas"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3956,
+            "measurementUnit": null,
+            "title": "eSIM qo'llab-quvvatlash",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 579706,
+          "name": "Ko'rsatilmagan"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 4770,
+            "measurementUnit": null,
+            "title": "Qurilma modeli",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 631994,
+          "name": "Honor X9C Smart"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 929,
+            "measurementUnit": null,
+            "title": "SIM form-faktori",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 62556,
+          "name": "Nano-SIM"
+        }
+      ],
+      "characteristicValues": [
+        {
+          "id": 6265722,
+          "title": "Honor X9C Smart 8/256 GB",
+          "value": "Honor X9C Smart 8/256 GB",
+          "characteristic": { "id": 6265721, "title": "Honor", "type": "TEXT" }
+        },
+        {
+          "id": -124,
+          "title": "Feruza ",
+          "value": "#71c5a1",
+          "characteristic": { "id": -1, "title": "Rang", "type": "IMAGE" }
+        }
+      ]
+    },
+    {
+      "id": 5065672,
+      "availableAmount": 0,
+      "skuTitle": "СОТОВЫЕ-9СSMART-8GA256S-БЕЛЫЙ",
+      "sellPrice": 3239000,
+      "fullPrice": 3249000,
+      "discount": {
+        "discountPrice": null,
+        "discountAmount": null,
+        "priceText": null
+      },
+      "properties": [
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 961,
+            "measurementUnit": null,
+            "title": "Ishlab chiqarish mamlakati",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 66032,
+          "name": "Xitoy"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 1187,
+            "measurementUnit": null,
+            "title": "Brend",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 113201,
+          "name": "Honor"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 1188,
+            "measurementUnit": null,
+            "title": "Model",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 611791,
+          "name": "Honor X9c Smart 5G"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 924,
+            "measurementUnit": null,
+            "title": "Rang",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 62325,
+          "name": "Oq"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3455,
+            "measurementUnit": null,
+            "title": "SIM-karta uyalari soni",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 525027,
+          "name": "2"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3276,
+            "measurementUnit": null,
+            "title": "Ekran turi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 613963,
+          "name": "TFT"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3274,
+            "measurementUnit": null,
+            "title": "Ekranni yangilash tezligi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 506301,
+          "name": "120 GHz"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3466,
+            "measurementUnit": null,
+            "title": "Xotira kartasini qo'llab-quvvatlash",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 580964,
+          "name": "Mavjud emas"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 946,
+            "measurementUnit": null,
+            "title": "Slotlar vazifasi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 64627,
+          "name": "SIM 2"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 946,
+            "measurementUnit": null,
+            "title": "Slotlar vazifasi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 64626,
+          "name": "SIM 1"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3956,
+            "measurementUnit": null,
+            "title": "eSIM qo'llab-quvvatlash",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 579706,
+          "name": "Ko'rsatilmagan"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 4342,
+            "measurementUnit": null,
+            "title": "Operatsion tizim",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 593082,
+          "name": "Android"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 957,
+            "measurementUnit": null,
+            "title": "Autentifikatsiya",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 65517,
+          "name": "Yuzni aniqlash"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 957,
+            "measurementUnit": null,
+            "title": "Autentifikatsiya",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 65518,
+          "name": "Barmoq izi skaneri"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 2773,
+            "measurementUnit": null,
+            "title": "Operativ xotira, Gb",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 199040,
+          "name": "8"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3457,
+            "measurementUnit": null,
+            "title": "Old kamera aniqligi",
+            "type": "RANGED_VALUE"
+          },
+          "id": 525031,
+          "name": "16"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3453,
+            "measurementUnit": null,
+            "title": "Ekran diagonali",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 523928,
+          "name": "6.5\" dan"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3456,
+            "measurementUnit": null,
+            "title": "Asosiy kamera aniqligi",
+            "type": "RANGED_VALUE"
+          },
+          "id": 525030,
+          "name": "108"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3575,
+            "measurementUnit": null,
+            "title": "NFC",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 542676,
+          "name": "Mavjud"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 2772,
+            "measurementUnit": null,
+            "title": "O'rnatilgan xotira, Gb",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 199029,
+          "name": "256"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 4770,
+            "measurementUnit": null,
+            "title": "Qurilma modeli",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 631994,
+          "name": "Honor X9C Smart"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 929,
+            "measurementUnit": null,
+            "title": "SIM form-faktori",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 62556,
+          "name": "Nano-SIM"
+        }
+      ],
+      "characteristicValues": [
+        {
+          "id": 6265722,
+          "title": "Honor X9C Smart 8/256 GB",
+          "value": "Honor X9C Smart 8/256 GB",
+          "characteristic": { "id": 6265721, "title": "Honor", "type": "TEXT" }
+        },
+        {
+          "id": -5,
+          "title": "Oq",
+          "value": "#ffffff",
+          "characteristic": { "id": -1, "title": "Rang", "type": "IMAGE" }
+        }
+      ]
+    },
+    {
+      "id": 5065670,
+      "availableAmount": 2,
+      "skuTitle": "СОТОВЫЕ-9СSMART-8GA256S-ЧЕРН",
+      "sellPrice": 3239000,
+      "fullPrice": 3249000,
+      "discount": {
+        "discountPrice": null,
+        "discountAmount": null,
+        "priceText": null
+      },
+      "properties": [
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 961,
+            "measurementUnit": null,
+            "title": "Ishlab chiqarish mamlakati",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 66032,
+          "name": "Xitoy"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 1187,
+            "measurementUnit": null,
+            "title": "Brend",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 113201,
+          "name": "Honor"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 1188,
+            "measurementUnit": null,
+            "title": "Model",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 611791,
+          "name": "Honor X9c Smart 5G"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 924,
+            "measurementUnit": null,
+            "title": "Rang",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 62326,
+          "name": "Qora"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 2773,
+            "measurementUnit": null,
+            "title": "Operativ xotira, Gb",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 199040,
+          "name": "8"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3456,
+            "measurementUnit": null,
+            "title": "Asosiy kamera aniqligi",
+            "type": "RANGED_VALUE"
+          },
+          "id": 525030,
+          "name": "108"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3455,
+            "measurementUnit": null,
+            "title": "SIM-karta uyalari soni",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 525027,
+          "name": "2"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3575,
+            "measurementUnit": null,
+            "title": "NFC",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 542676,
+          "name": "Mavjud"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 2772,
+            "measurementUnit": null,
+            "title": "O'rnatilgan xotira, Gb",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 199029,
+          "name": "256"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 946,
+            "measurementUnit": null,
+            "title": "Slotlar vazifasi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 64627,
+          "name": "SIM 2"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 946,
+            "measurementUnit": null,
+            "title": "Slotlar vazifasi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 64626,
+          "name": "SIM 1"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3276,
+            "measurementUnit": null,
+            "title": "Ekran turi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 613963,
+          "name": "TFT"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3274,
+            "measurementUnit": null,
+            "title": "Ekranni yangilash tezligi",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 506301,
+          "name": "120 GHz"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3466,
+            "measurementUnit": null,
+            "title": "Xotira kartasini qo'llab-quvvatlash",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 580964,
+          "name": "Mavjud emas"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3956,
+            "measurementUnit": null,
+            "title": "eSIM qo'llab-quvvatlash",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 579706,
+          "name": "Ko'rsatilmagan"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3453,
+            "measurementUnit": null,
+            "title": "Ekran diagonali",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 523928,
+          "name": "6.5\" dan"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 4342,
+            "measurementUnit": null,
+            "title": "Operatsion tizim",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 593082,
+          "name": "Android"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 957,
+            "measurementUnit": null,
+            "title": "Autentifikatsiya",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 65517,
+          "name": "Yuzni aniqlash"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 957,
+            "measurementUnit": null,
+            "title": "Autentifikatsiya",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 65518,
+          "name": "Barmoq izi skaneri"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 3457,
+            "measurementUnit": null,
+            "title": "Old kamera aniqligi",
+            "type": "RANGED_VALUE"
+          },
+          "id": 525031,
+          "name": "16"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 4770,
+            "measurementUnit": null,
+            "title": "Qurilma modeli",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 631994,
+          "name": "Honor X9C Smart"
+        },
+        {
+          "description": null,
+          "filter": {
+            "description": null,
+            "id": 929,
+            "measurementUnit": null,
+            "title": "SIM form-faktori",
+            "type": "MULTIPLE_CHOICE"
+          },
+          "id": 62556,
+          "name": "Nano-SIM"
+        }
+      ],
+      "characteristicValues": [
+        {
+          "id": 6265722,
+          "title": "Honor X9C Smart 8/256 GB",
+          "value": "Honor X9C Smart 8/256 GB",
+          "characteristic": { "id": 6265721, "title": "Honor", "type": "TEXT" }
+        },
+        {
+          "id": -1,
+          "title": "Qora",
+          "value": "#000000",
+          "characteristic": { "id": -1, "title": "Rang", "type": "IMAGE" }
+        }
+      ]
+    }
+  ],
+  "shop": {
+    "id": 44785,
+    "title": "BIO MOBILE PHONE",
+    "shortTitle": "",
+    "url": "biomobilephone",
+    "rating": 4.6,
+    "ordersQuantity": 347,
+    "feedbackQuantity": 132,
+    "official": false,
+    "seller": {
+      "accountId": 8020878,
+      "legalRecords": [
+        { "name": null, "value": "ИП Umarov Abduqahhor Faxriddin ogli" }
+      ]
+    }
+  },
+  "originality": false,
+  "actions": [
+    {
+      "location": "PRODUCT_BOTTOM_BAR",
+      "type": "MOTIVATION",
+      "text": "Bu haftada 12 kishi sotib oldi"
+    }
+  ]
+}

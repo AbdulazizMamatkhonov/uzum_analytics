@@ -1,0 +1,57 @@
+{
+  "query": {
+    "operationName": "getMakeSearch",
+    "variables": {
+      "queryInput": {
+        "categoryId": 10004,
+        "showAdultContent": "TRUE",
+        "filters": [],
+        "sort": "BY_RELEVANCE_DESC",
+        "pagination": {
+          "offset": 10000,
+          "limit": 100
+        },
+        "correctQuery": false,
+        "getFastCategories": true,
+        "fastCategoriesLimit": 11,
+        "fastCategoriesLevelOffset": 2,
+        "getPromotionItems": true,
+        "getFastFacets": false,
+        "fastFacetsLimit": 0
+      }
+    },
+    "query": "query getMakeSearch($queryInput: MakeSearchQueryInput!) {\n          makeSearch(query: $queryInput) {\n            items {\n              catalogCard {\n                productId\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n        }"
+  },
+  "response": {
+    "data": null,
+    "errors": [
+      {
+        "message": "validate: too big query offset: validation error",
+        "path": [
+          "makeSearch"
+        ]
+      }
+    ],
+    "extensions": {
+      "valueCompletion": [
+        {
+          "message": "Cannot return null for non-nullable field Query.makeSearch",
+          "path": []
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-04-19T15:36:52.107Z",
+  "offset": 10000,
+  "limit": 100,
+  "searchType": "category",
+  "searchValue": "10004",
+  "retryCount": 0,
+  "jitter": 26,
+  "requestMetrics": {
+    "totalRequests": 102,
+    "requestsSinceLastRateLimit": 102,
+    "timeSinceLastRateLimit": 1745077011246,
+    "rateLimitHistory": []
+  }
+}
