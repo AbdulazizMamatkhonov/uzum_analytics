@@ -1,0 +1,76 @@
+{
+  "query": {
+    "operationName": "getMakeSearch",
+    "variables": {
+      "queryInput": {
+        "categoryId": 12690,
+        "showAdultContent": "TRUE",
+        "filters": [],
+        "sort": "BY_RELEVANCE_DESC",
+        "pagination": {
+          "offset": 1800,
+          "limit": 100
+        },
+        "correctQuery": false,
+        "getFastCategories": true,
+        "fastCategoriesLimit": 11,
+        "fastCategoriesLevelOffset": 2,
+        "getPromotionItems": true,
+        "getFastFacets": false,
+        "fastFacetsLimit": 0
+      }
+    },
+    "query": "query getMakeSearch($queryInput: MakeSearchQueryInput!) {\n          makeSearch(query: $queryInput) {\n            items {\n              catalogCard {\n                productId\n                __typename\n              }\n              __typename\n            }\n            __typename\n          }\n        }"
+  },
+  "response": {
+    "data": {
+      "makeSearch": {
+        "items": null,
+        "__typename": "MakeSearchResult"
+      }
+    },
+    "extensions": {
+      "valueCompletion": [
+        {
+          "message": "Cannot return null for non-nullable field CatalogCard.productId",
+          "path": [
+            "makeSearch",
+            "items",
+            32,
+            "catalogCard"
+          ]
+        },
+        {
+          "message": "Cannot return null for non-nullable field Item.catalogCard",
+          "path": [
+            "makeSearch",
+            "items",
+            32,
+            "catalogCard"
+          ]
+        },
+        {
+          "message": "Cannot return null for non-nullable array element of type Item at index 32",
+          "path": [
+            "makeSearch",
+            "items",
+            32
+          ]
+        }
+      ]
+    }
+  },
+  "timestamp": "2025-04-12T14:55:10.286Z",
+  "offset": 1800,
+  "limit": 100,
+  "searchType": "category",
+  "searchValue": "12690",
+  "retryCount": 0,
+  "jitter": 159,
+  "requestMetrics": {
+    "totalRequests": 21,
+    "requestsSinceLastRateLimit": 21,
+    "timeSinceLastRateLimit": 1744469708966,
+    "rateLimitHistory": []
+  }
+}

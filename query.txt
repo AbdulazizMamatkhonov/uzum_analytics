@@ -1,0 +1,62 @@
+{
+  "operationName": "getMakeSearch",
+  "variables": {
+    "queryInput": {
+      "text": "telefon", // this is what the user will enter to scrape data 
+    //   "categoryId": "",
+      "showAdultContent": "NONE",
+      "filters": [],
+      "sort": "BY_RELEVANCE_DESC",
+      "pagination": {
+        "offset": 1300,
+        "limit": 100
+      },
+      "correctQuery": true,
+      "getFastCategories": true,
+      "fastCategoriesLimit": 11,
+      "fastCategoriesLevelOffset": 2,
+      "getPromotionItems": true,
+      "getFastFacets": false,
+      "fastFacetsLimit": 0
+    }
+  },
+  "query": "query getMakeSearch($queryInput: MakeSearchQueryInput!) {\n  makeSearch(query: $queryInput) {\n    items {\n      catalogCard {\n        id\n      }\n    }\n  }\n}"
+}
+// query for retrieving ids of a query in a batch of 100 
+
+
+
+
+// query for single item based on id 
+{
+  "operationName": "ProductPage",
+  "variables": {
+    "productId": 1369412 // this is the id
+  },
+  "query": "query ProductPage($productId: Int!) { productPage(id: $productId) { product { title rating minSellPrice shortDescription ordersQuantity } actions { ... on MotivationAction { text } } } }"
+}
+
+
+
+
+
+
+sec-ch-ua-platform:"Windows"
+authorization:Bearer eyJraWQiOiIwcE9oTDBBVXlWSXF1V0w1U29NZTdzcVNhS2FqYzYzV1N5THZYb0ZhWXRNIiwiYWxnIjoiRWREU0EiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJVenVtIElEIiwiaWF0IjoxNzQzNzEwMzQyLCJzdWIiOiJmNjc2ZmE5My0zNWMwLTQ3NDEtOGQ0MS0wY2MwNDc5YWY4OGQiLCJhdWQiOlsidXp1bV9hcHBzIiwibWFya2V0L3dlYiJdLCJldmVudHMiOnt9LCJleHAiOjE3NDM3MzE5NDJ9.EO8ZzFlrlXaaNyFu-oHEMcf1UKwU_ZpM74JUXUIANXNs-apUNTLOE_nx8o-3O9ScGCSTRXk8K-dUpkgQYyeJDQ
+x-context:null
+x-iid:85a8a160-a1f7-4db8-8919-4e87cc4fc349
+sec-ch-ua:"Chromium";v="134", "Not:A-Brand";v="24", "Google Chrome";v="134"
+sec-ch-ua-mobile:?0
+baggage:sentry-environment=production,sentry-release=uzum-market%401.45.0,sentry-public_key=948fdc05a99a018e8d3ab003bee4b5a3,sentry-trace_id=c502481dbefd440db29f433c55027e21,sentry-sample_rate=0.01,sentry-transaction=search,sentry-sampled=false
+sentry-trace:c502481dbefd440db29f433c55027e21-ad115765d7ab7df6-0
+User-Agent:Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+accept:*/*
+apollographql-client-version:1.45.0
+content-type:application/json
+apollographql-client-name:web-customers
+Sec-Fetch-Site:same-site
+Sec-Fetch-Mode:cors
+Sec-Fetch-Dest:empty
+host:graphql.uzum.uz
+
+// headers
